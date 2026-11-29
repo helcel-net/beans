@@ -2585,9 +2585,9 @@ map-stream@0.0.7:
   integrity sha512-C0X0KQmGm3N2ftbTGBhSyuydQ+vV1LC3f3zPvT3RXHXNZrvfPZcoXp/N5DOa8vedX/rTMm2CjTtivFg2STJMRQ==
 
 mapshaper@^0.8.0:
-  version "0.8.13"
-  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.13.tgz#8def3a91b2c454fbc5447699bb23383feb09cb4b"
-  integrity sha512-NwQ3+eS95Fwh4s87ZA+eO2RbnX2WjIiQjlSZcie85tjaacw3uOG3Rga6j5CEXgD1cRLTfQP2TTKVl4g5QXavaw==
+  version "0.8.14"
+  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.14.tgz#5c663e89efede0e34c3b1e74292d6539cc953bf5"
+  integrity sha512-wNbSWQxdgoWDhR0SVJy9me9fb7e85KlL7gT5Ud/ZS/IadBl74Deg8+7Ucj0a9J9cpRMTSWtN8vNfdjhDY/m0Mg==
   dependencies:
     "@bokuweb/zstd-wasm" "^0.0.27"
     "@ngageoint/geopackage" "^4.2.10"
