@@ -102,7 +102,7 @@ dependencies {
 
 
     implementation platform('androidx.compose:compose-bom:2026.11.01')
-    debugImplementation 'androidx.compose.ui:ui-tooling:1.12.1'
+    debugImplementation 'androidx.compose.ui:ui-tooling:1.13.0'
 }
 
 tasks.configureEach { task ->
