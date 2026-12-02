@@ -229,9 +229,9 @@
   integrity sha512-FqALmHI8D4o6lk/LRWDnhw95z5eO+eAa6ORjVg09YRR7BkcM6oPHU9uyC0gtQG5vpFLvgpeU4+zEAz2H8APHNw==
 
 "@rollup/rollup-linux-x64-gnu@^4.44.1":
-  version "4.69.1"
-  resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.69.1.tgz#76d97d005a84280bdd5394e3d8ebc334479699df"
-  integrity sha512-Kbm4FoPozFvVHKMXzvgorwSMy7wdA2mDY/dk3gsoHNxmNz9cslSmxf1V3KgvT99v62MNOqUYS+3ospRZ2l+hoA==
+  version "4.69.2"
+  resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.69.2.tgz#e5125a72007eda1aa4b27ad09f2d80d029ed1d60"
+  integrity sha512-f6r8/c2UkIDBKlw5qutZRjLMIlsBdb8auSvZODyG7+DX4dG8abi91IqnGxntj0K0PJTjLk1y6Z0An3noMOF7dw==
 
 "@swc/helpers@^0.5.12":
   version "0.5.24"
@@ -297,13 +297,13 @@
     "@types/geojson" "^7946.0.10"
     tslib "^2.8.1"
 
-"@turf/bbox@*", "@turf/bbox@7.4.0":
-  version "7.4.0"
-  resolved "https://registry.yarnpkg.com/@turf/bbox/-/bbox-7.4.0.tgz#29a3d64231741e323d63009bc50f1fc2b827e8be"
-  integrity sha512-yOX9lALc2GmjYUIE99+nRj7eZA7eDtx7Ixu/hrgIo+YqHvL1reaPVTC9rQWMHMm0pH0/WHjzk8uOpAHjptrudQ==
+"@turf/bbox@*":
+  version "7.5.1"
+  resolved "https://registry.yarnpkg.com/@turf/bbox/-/bbox-7.5.1.tgz#e0b2ab7e7e7ef70f3dc7e98c80876b6d8769f861"
+  integrity sha512-sueTEkqIuNlMArMnYkuStZ+tMidc1rQqB4utIo+CwD9lqJ+wvNAzmuy3YQndqWELnZsP7QKqvU1kpVSJ9tA4xA==
   dependencies:
-    "@turf/helpers" "7.4.0"
-    "@turf/meta" "7.4.0"
+    "@turf/helpers" "7.5.1"
+    "@turf/meta" "7.5.1"
     "@types/geojson" "^7946.0.10"
     tslib "^2.8.1"
 
@@ -314,6 +314,16 @@
   dependencies:
     "@turf/helpers" "^6.3.0"
     "@turf/meta" "^6.3.0"
+
+"@turf/bbox@7.4.0":
+  version "7.4.0"
+  resolved "https://registry.yarnpkg.com/@turf/bbox/-/bbox-7.4.0.tgz#29a3d64231741e323d63009bc50f1fc2b827e8be"
+  integrity sha512-yOX9lALc2GmjYUIE99+nRj7eZA7eDtx7Ixu/hrgIo+YqHvL1reaPVTC9rQWMHMm0pH0/WHjzk8uOpAHjptrudQ==
+  dependencies:
+    "@turf/helpers" "7.4.0"
+    "@turf/meta" "7.4.0"
+    "@types/geojson" "^7946.0.10"
+    tslib "^2.8.1"
 
 "@turf/bbox@^6.5.0":
   version "6.5.0"
@@ -918,6 +928,14 @@
     "@types/geojson" "^7946.0.10"
     tslib "^2.8.1"
 
+"@turf/helpers@7.5.1":
+  version "7.5.1"
+  resolved "https://registry.yarnpkg.com/@turf/helpers/-/helpers-7.5.1.tgz#a6474e6160c666c36ef4f45bc3b7e8b52713bc7c"
+  integrity sha512-tPEbYTnpOqiu+jjjawSX5h36E4GDtXh+Ip2e/OeAf9PDnBt058nB2f2jl5hjEqNSQPU/GmL4asFXWZOx2FD9AA==
+  dependencies:
+    "@types/geojson" "^7946.0.10"
+    tslib "^2.8.1"
+
 "@turf/hex-grid@7.4.0":
   version "7.4.0"
   resolved "https://registry.yarnpkg.com/@turf/hex-grid/-/hex-grid-7.4.0.tgz#d7d3400ec2446313a00eb5a141af9d29633f2076"
@@ -1208,6 +1226,15 @@
   integrity sha512-3cLUvlEyDuSnMSzrjhaLAEiYR8xhbfWyTVQlrlEw40xL81d4KF4PqUWbjTXKpXZStdYbet2GCurl79KMypNw6g==
   dependencies:
     "@turf/helpers" "7.4.0"
+    "@types/geojson" "^7946.0.10"
+    tslib "^2.8.1"
+
+"@turf/meta@7.5.1":
+  version "7.5.1"
+  resolved "https://registry.yarnpkg.com/@turf/meta/-/meta-7.5.1.tgz#27f04c40591dc642fa37db78e86d81a3b56e3f67"
+  integrity sha512-yx99toFmfcnE8QR6hPHY5PD8h2dPjZnljbWSxqPqeH/lB3lyGPVDtMLCxAkVk2j0nhktPJkszQinti5T6A2fMg==
+  dependencies:
+    "@turf/helpers" "7.5.1"
     "@types/geojson" "^7946.0.10"
     tslib "^2.8.1"
 
@@ -2448,9 +2475,9 @@ hyparquet@1.25.6:
   integrity sha512-Q9W5IjkVch3ZMnYd4qFv2q8suu5Jc36yt7J+zUNM9grwnP1S189icp0jdEQKM5HJvQkTVy8NMiQ8n/dM5QAt1A==
 
 hyparquet@^1.25.6:
-  version "1.33.2"
-  resolved "https://registry.yarnpkg.com/hyparquet/-/hyparquet-1.33.2.tgz#035fb1f52107f954c7aea11bc6c9c80a52b5757c"
-  integrity sha512-ShBSTCzDKG+ruyf2LpZ8DkNjYSmMA/VoBiFBQKi3lpQbste0NFGQfrAobgtnqLA+k+WU9dnXYM0wtIxmuid5Cg==
+  version "1.34.0"
+  resolved "https://registry.yarnpkg.com/hyparquet/-/hyparquet-1.34.0.tgz#71faf3a4c0b3ff5f2fd17f58b422fbffeec1a038"
+  integrity sha512-2LZjPgPbv4/rsqbGbhOzFKDSwM2SnvV9gBF99tmTU60wAp51vgq4V2tuUJvFFtUGp4z7zTVctX1i/Cw/2OsJaw==
 
 hysnappy@1.1.1:
   version "1.1.1"
@@ -2585,9 +2612,9 @@ map-stream@0.0.7:
   integrity sha512-C0X0KQmGm3N2ftbTGBhSyuydQ+vV1LC3f3zPvT3RXHXNZrvfPZcoXp/N5DOa8vedX/rTMm2CjTtivFg2STJMRQ==
 
 mapshaper@^0.8.0:
-  version "0.8.16"
-  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.16.tgz#ef25be290f92abe02f04025a2e42e93faef48ca6"
-  integrity sha512-op3fVoSy21z2wNOWV5T/bircN+VCoRr5ZAe/mh6NsgEq4skrFsSyJ5f7JciIY3PzrPWCFOCogKwOnZT515uB8Q==
+  version "0.8.17"
+  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.17.tgz#ea7ed6a7675033befcf2a1b68e7a704aabb4d8ca"
+  integrity sha512-zME718tRe1uCjnItmZC78UtMjeI93YK09O3edNtDDb95c4SLKhOBUs8jwPn0wKL2K1LjgSAa7nokemW5leC3VA==
   dependencies:
     "@bokuweb/zstd-wasm" "^0.0.27"
     "@ngageoint/geopackage" "^4.2.10"
