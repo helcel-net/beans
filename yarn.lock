@@ -229,9 +229,9 @@
   integrity sha512-FqALmHI8D4o6lk/LRWDnhw95z5eO+eAa6ORjVg09YRR7BkcM6oPHU9uyC0gtQG5vpFLvgpeU4+zEAz2H8APHNw==
 
 "@rollup/rollup-linux-x64-gnu@^4.44.1":
-  version "4.69.2"
-  resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.69.2.tgz#e5125a72007eda1aa4b27ad09f2d80d029ed1d60"
-  integrity sha512-f6r8/c2UkIDBKlw5qutZRjLMIlsBdb8auSvZODyG7+DX4dG8abi91IqnGxntj0K0PJTjLk1y6Z0An3noMOF7dw==
+  version "4.70.0"
+  resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.70.0.tgz#3f7c465d9b19ee8cb09214bf34801ae59ae6e4fa"
+  integrity sha512-HtW1O4zOk0cxfRk4U2WLz1D3K7xYkSFj5uNo3ggK1yCS8qt08q5lQxSwkJifS8QF1TmbkikaY3ScoMt4vITWeg==
 
 "@swc/helpers@^0.5.12":
   version "0.5.24"
@@ -2462,9 +2462,9 @@ hyparquet@1.25.6:
   integrity sha512-Q9W5IjkVch3ZMnYd4qFv2q8suu5Jc36yt7J+zUNM9grwnP1S189icp0jdEQKM5HJvQkTVy8NMiQ8n/dM5QAt1A==
 
 hyparquet@^1.25.6:
-  version "1.34.0"
-  resolved "https://registry.yarnpkg.com/hyparquet/-/hyparquet-1.34.0.tgz#71faf3a4c0b3ff5f2fd17f58b422fbffeec1a038"
-  integrity sha512-2LZjPgPbv4/rsqbGbhOzFKDSwM2SnvV9gBF99tmTU60wAp51vgq4V2tuUJvFFtUGp4z7zTVctX1i/Cw/2OsJaw==
+  version "1.34.1"
+  resolved "https://registry.yarnpkg.com/hyparquet/-/hyparquet-1.34.1.tgz#216413d6d19adf1fc1bcbb521fbf928a1479f1e4"
+  integrity sha512-2I7T6Y7YXbvk3jlf2yd3lFmyDS1Ybw8oVa6g5vGpzZcfdVwIGX0NST5zysWbXUi2k0cylCJe1QJFO6447xahgg==
 
 hysnappy@1.1.1:
   version "1.1.1"
@@ -2599,9 +2599,9 @@ map-stream@0.0.7:
   integrity sha512-C0X0KQmGm3N2ftbTGBhSyuydQ+vV1LC3f3zPvT3RXHXNZrvfPZcoXp/N5DOa8vedX/rTMm2CjTtivFg2STJMRQ==
 
 mapshaper@^0.8.0:
-  version "0.8.17"
-  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.17.tgz#ea7ed6a7675033befcf2a1b68e7a704aabb4d8ca"
-  integrity sha512-zME718tRe1uCjnItmZC78UtMjeI93YK09O3edNtDDb95c4SLKhOBUs8jwPn0wKL2K1LjgSAa7nokemW5leC3VA==
+  version "0.8.18"
+  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.18.tgz#9cdb24a3516b7e990f7ed659f463695533d77bb1"
+  integrity sha512-i2ET1p3hSqXCmzmnzH0sh0XsUnqkcaAcmtB1/gaERvOFEmwTBLyry4CElwkpHb6o7eQuPqQAEtHYTNIj2i/bIg==
   dependencies:
     "@bokuweb/zstd-wasm" "^0.0.27"
     "@ngageoint/geopackage" "^4.2.10"
