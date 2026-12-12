@@ -229,9 +229,9 @@
   integrity sha512-FqALmHI8D4o6lk/LRWDnhw95z5eO+eAa6ORjVg09YRR7BkcM6oPHU9uyC0gtQG5vpFLvgpeU4+zEAz2H8APHNw==
 
 "@rollup/rollup-linux-x64-gnu@^4.44.1":
-  version "4.70.0"
-  resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.70.0.tgz#3f7c465d9b19ee8cb09214bf34801ae59ae6e4fa"
-  integrity sha512-HtW1O4zOk0cxfRk4U2WLz1D3K7xYkSFj5uNo3ggK1yCS8qt08q5lQxSwkJifS8QF1TmbkikaY3ScoMt4vITWeg==
+  version "4.70.2"
+  resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.70.2.tgz#a8b9fb0bbab4387dcb4d23349d61585585469ae7"
+  integrity sha512-CSinGpzV571qR8QVGzfWCcI2HTuy6iIA/xyJslHbaG10Cv4nD7aGklxLwJNozEmE6kxe2zPsKp1MC2HTW73meA==
 
 "@swc/helpers@^0.5.12":
   version "0.5.24"
@@ -1933,9 +1933,9 @@
   integrity sha512-tdJz7jaWFu4nR+8b2B+CdPZ6811ighYylWsu2hpsivapzW058yP0KdfZuNY89IiRe5jbKvBGXN3LQdN2KPXVdQ==
 
 "@types/node@*":
-  version "26.6.11"
-  resolved "https://registry.yarnpkg.com/@types/node/-/node-26.6.11.tgz#17799a1ddc1edfc99222a906a0952b3c9be8794a"
-  integrity sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==
+  version "26.6.12"
+  resolved "https://registry.yarnpkg.com/@types/node/-/node-26.6.12.tgz#955dca42dec0bea2a6898e0fdc52f40171ccabac"
+  integrity sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==
   dependencies:
     undici-types "~8.9.0"
 
@@ -2293,10 +2293,15 @@ fast-wrap-ansi@^0.2.0:
   dependencies:
     fast-string-width "^3.0.2"
 
-fflate@0.8.3, fflate@^0.8.0:
+fflate@0.8.3:
   version "0.8.3"
   resolved "https://registry.yarnpkg.com/fflate/-/fflate-0.8.3.tgz#bc27d8eb30343d4d512abb03480202ce65d825fc"
   integrity sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA==
+
+fflate@^0.8.0:
+  version "0.8.4"
+  resolved "https://registry.yarnpkg.com/fflate/-/fflate-0.8.4.tgz#a30a20ba2cadec377d4a029cb9e530e9af10c880"
+  integrity sha512-31zLjOeUJqsPvFbeH42HtJbWsD1yuoqmx8qkBr34rC7FbWbN8R8wdFydoXLcT2zM+LjOdXZxUQ6e7lcub5vuoQ==
 
 file-uri-to-path@1.0.0:
   version "1.0.0"
@@ -2314,9 +2319,9 @@ flatbush@^4.6.0:
   integrity sha512-rEnIhaT0LPOgg7RdrHWy6wE4D4bZuUwJ92lz0r3/eAgRzRBEyFftFUg+9CtTmnRVQ7Q3Ub93vUdNj8/9n9b5fA==
 
 flatgeobuf@^4.3.4:
-  version "4.6.1"
-  resolved "https://registry.yarnpkg.com/flatgeobuf/-/flatgeobuf-4.6.1.tgz#3c25d0ef59bcff3234de0a6f688aeb2edcec8f6e"
-  integrity sha512-oj1QaFZ91dxI+HdX/t4iu7sdMOz1y2wKDLdNvz+5n70WQ1qpMC19P4mjvS/j4tcllYlYioKCGPIKF3uR9RGuOg==
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/flatgeobuf/-/flatgeobuf-4.7.0.tgz#85b7bc4628d69e0bad5b66f2b6fae3719cff87cb"
+  integrity sha512-Dy8RpnO0cnFoz4HWFsGCbDYoMG3K588kJr6/Btw35d2BtDD8/sbk5eu0ti0AB3tVB2gV7omamzf+5vDgSLjvqg==
   dependencies:
     "@bokuweb/zstd-wasm" "0.0.27"
     "@repeaterjs/repeater" "3.1.0"
@@ -2399,9 +2404,9 @@ geojson-stream@0.1.0:
     through "^2.3.4"
 
 geotiff-geokeys-to-proj4@^2026.10.9:
-  version "2026.11.15"
-  resolved "https://registry.yarnpkg.com/geotiff-geokeys-to-proj4/-/geotiff-geokeys-to-proj4-2026.11.15.tgz#c2260b86199280c3e092ce567c92efe42942f251"
-  integrity sha512-uY5svBxyjLu/jGKs1jZejsqv1ItFtDBk0LVQGcBNeFZ1RN4Xhr9AQPhC5++ohwrQKYW+V+AOk1kJHELSCydj3g==
+  version "2026.12.12"
+  resolved "https://registry.yarnpkg.com/geotiff-geokeys-to-proj4/-/geotiff-geokeys-to-proj4-2026.12.12.tgz#3e9a580cc799f42d9a7ee6bb2752d8268fa70f1f"
+  integrity sha512-i8ulRcYpQAUjap5T60K7VjyUYAa9lfiI/n7cZwzpaKPw3vCZRd3xXSYaBzNMWfeddQwqSVwaVmzY2HSuR2F+uw==
 
 geotiff@^3.0.5:
   version "3.0.5"
@@ -2442,9 +2447,9 @@ has-flag@^4.0.0:
   integrity sha512-EykJT/Q1KjTWctppgIAgfSO0tKVuZUjhgMr17kqTumMl6Afv3EISleU7qZUzoXDFTAHTDC4NOoG/ZxU3EvlMPQ==
 
 hyparquet-compressors@^1.1.1:
-  version "1.1.4"
-  resolved "https://registry.yarnpkg.com/hyparquet-compressors/-/hyparquet-compressors-1.1.4.tgz#3f83fe9352cb5aef977dde8e6b6113970277d3c1"
-  integrity sha512-o2MxfRQi7KUMOoaCk4vKsn45bki0Qnmt+qhQ5gwG6/2bOp86JttjulhQ7XFxu0qeMRdluqFGWjeuKDht0xuO9g==
+  version "1.1.5"
+  resolved "https://registry.yarnpkg.com/hyparquet-compressors/-/hyparquet-compressors-1.1.5.tgz#54ec2cd4463e7a9984c9f5e8fd967e47c76f46f2"
+  integrity sha512-l34Dsd9rRxt99WBhZxPagGi54TQgURA2VrMqqOmEByPAlEE1PciAUUZ1QiaSAS/PNDBJ50rcOfrHXGrTaq7MKw==
   dependencies:
     fzstd "0.1.1"
     hysnappy "1.1.1"
@@ -2462,9 +2467,9 @@ hyparquet@1.25.6:
   integrity sha512-Q9W5IjkVch3ZMnYd4qFv2q8suu5Jc36yt7J+zUNM9grwnP1S189icp0jdEQKM5HJvQkTVy8NMiQ8n/dM5QAt1A==
 
 hyparquet@^1.25.6:
-  version "1.34.2"
-  resolved "https://registry.yarnpkg.com/hyparquet/-/hyparquet-1.34.2.tgz#f166ae3fba33f901b9b36358bf60234f9f1f511f"
-  integrity sha512-IE+b0vh9bPLzTeomP9gcuiHR+1LwHfwD6KQSWPCv1oRPTTT7KP0b8mtEYWpElS9wn4R5oyyko4KW2lpyQDTFQQ==
+  version "1.35.1"
+  resolved "https://registry.yarnpkg.com/hyparquet/-/hyparquet-1.35.1.tgz#dcc726d4a8889a1d5b21c72190c5e21bfe70e2d5"
+  integrity sha512-dFXyV240qENWh0KIcfBoZLvVJlV5cHIn7s+YugA4s/qceJdS/MzOQenNrM74gaM+8MCCJZm2ZasbJpHDGT8/0A==
 
 hysnappy@1.1.1:
   version "1.1.1"
@@ -2599,9 +2604,9 @@ map-stream@0.0.7:
   integrity sha512-C0X0KQmGm3N2ftbTGBhSyuydQ+vV1LC3f3zPvT3RXHXNZrvfPZcoXp/N5DOa8vedX/rTMm2CjTtivFg2STJMRQ==
 
 mapshaper@^0.8.0:
-  version "0.8.21"
-  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.21.tgz#307332aac7a4376c27b43c5a903339dde29758d1"
-  integrity sha512-aZCjshXXkuN3Ev4UUU/hsb/ae9VYV1nDiKtYOaRJ4eTWBnllkJ8Jf6/1oPVF1px0eHNzMW9ic5XGvkaAynmN5Q==
+  version "0.8.22"
+  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.22.tgz#08d88588939495ca62b0ae997f589be6d900574b"
+  integrity sha512-EFyp53yzKjHwSypeYEcNKim5589UmZqSpUEW8iMVIH0Ipn8GRxtHYlA+V3jlJMq8Z7Y9ufs3GdePfVIFRyCmoQ==
   dependencies:
     "@bokuweb/zstd-wasm" "^0.0.27"
     "@ngageoint/geopackage" "^4.2.10"
