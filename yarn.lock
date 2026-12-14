@@ -229,9 +229,9 @@
   integrity sha512-FqALmHI8D4o6lk/LRWDnhw95z5eO+eAa6ORjVg09YRR7BkcM6oPHU9uyC0gtQG5vpFLvgpeU4+zEAz2H8APHNw==
 
 "@rollup/rollup-linux-x64-gnu@^4.44.1":
-  version "4.70.2"
-  resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.70.2.tgz#a8b9fb0bbab4387dcb4d23349d61585585469ae7"
-  integrity sha512-CSinGpzV571qR8QVGzfWCcI2HTuy6iIA/xyJslHbaG10Cv4nD7aGklxLwJNozEmE6kxe2zPsKp1MC2HTW73meA==
+  version "4.71.0"
+  resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.71.0.tgz#bd2868c5909c3e628488d76ca2894e26b03ae464"
+  integrity sha512-Y3yEqIAo53y1Qgg/r94kBSVxIfbBwS/sGbnJ+sOS0yk75td9nLxASu0b78zUnhCrB3QlnjWOci+DqtMj/MbGYQ==
 
 "@swc/helpers@^0.5.12":
   version "0.5.24"
@@ -2604,9 +2604,9 @@ map-stream@0.0.7:
   integrity sha512-C0X0KQmGm3N2ftbTGBhSyuydQ+vV1LC3f3zPvT3RXHXNZrvfPZcoXp/N5DOa8vedX/rTMm2CjTtivFg2STJMRQ==
 
 mapshaper@^0.8.0:
-  version "0.8.22"
-  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.22.tgz#08d88588939495ca62b0ae997f589be6d900574b"
-  integrity sha512-EFyp53yzKjHwSypeYEcNKim5589UmZqSpUEW8iMVIH0Ipn8GRxtHYlA+V3jlJMq8Z7Y9ufs3GdePfVIFRyCmoQ==
+  version "0.8.23"
+  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.23.tgz#f0508321dc32b07dc2e86540f1370676364f815e"
+  integrity sha512-xj1BfNwWg+8Zrx51dT+UYJzU6xNFyo3FquZrAn3C4MooXk41tFe7mpjvmRXC7Vw4S9lg+D0O2REaYfWTSbZUKA==
   dependencies:
     "@bokuweb/zstd-wasm" "^0.0.27"
     "@ngageoint/geopackage" "^4.2.10"
