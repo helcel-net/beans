@@ -229,9 +229,9 @@
   integrity sha512-FqALmHI8D4o6lk/LRWDnhw95z5eO+eAa6ORjVg09YRR7BkcM6oPHU9uyC0gtQG5vpFLvgpeU4+zEAz2H8APHNw==
 
 "@rollup/rollup-linux-x64-gnu@^4.44.1":
-  version "4.71.0"
-  resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.71.0.tgz#bd2868c5909c3e628488d76ca2894e26b03ae464"
-  integrity sha512-Y3yEqIAo53y1Qgg/r94kBSVxIfbBwS/sGbnJ+sOS0yk75td9nLxASu0b78zUnhCrB3QlnjWOci+DqtMj/MbGYQ==
+  version "4.71.1"
+  resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.71.1.tgz#dc5f7c8556d68d06e4bd4ecde7c0e539837cf050"
+  integrity sha512-fY3Xg/5OXMbBVGsVkXfHE5qrVeKOFX02+VXhrU0mYXO2583c4cXYaXYpFLuhNFmuXt2xjff074Vwptb3SrojVg==
 
 "@swc/helpers@^0.5.12":
   version "0.5.24"
@@ -2240,9 +2240,9 @@ earcut@^2.2.4:
   integrity sha512-/pjZsA1b4RPHbeWZQn66SWS8nZZWLQQ23oE3Eam7aroEFGEvwKAsJfZ9ytiEMycfzXWpca4FA9QIOehf7PocBQ==
 
 earcut@^3.0.0:
-  version "3.2.4"
-  resolved "https://registry.yarnpkg.com/earcut/-/earcut-3.2.4.tgz#a030635fbb9a639984ce0e319b0f16e17e6e15ad"
-  integrity sha512-FHc6yNpnTORB0tM5kmZ03iD2mDuNakDE2lvf4Hw1XkfxtEHIGVi01B/GqUSwx+NcC1WGjidAfpTXzeALtPtfpg==
+  version "3.2.5"
+  resolved "https://registry.yarnpkg.com/earcut/-/earcut-3.2.5.tgz#2cdf3fbfe5ee75901eb8c55035ad613638312068"
+  integrity sha512-JCdBMrEv2uwB6KF3cX8SHsJNuMEY5KGrDxwYhTnLijK0TFLg6MfigJQSHAyrOMYaQk+T7FTSvlqWvW3OQZXCcA==
 
 end-of-stream@^1.1.0, end-of-stream@^1.4.1:
   version "1.4.5"
@@ -2319,9 +2319,9 @@ flatbush@^4.6.0:
   integrity sha512-YO9i4RB4mkB+zVtuywtfFtfN192bgllytr0ioHk0b9CrFvBzCF8lA6+VeqtSHnNwNRqq+7Fzi4sCheLVHKeMsQ==
 
 flatgeobuf@^4.3.4:
-  version "4.7.0"
-  resolved "https://registry.yarnpkg.com/flatgeobuf/-/flatgeobuf-4.7.0.tgz#85b7bc4628d69e0bad5b66f2b6fae3719cff87cb"
-  integrity sha512-Dy8RpnO0cnFoz4HWFsGCbDYoMG3K588kJr6/Btw35d2BtDD8/sbk5eu0ti0AB3tVB2gV7omamzf+5vDgSLjvqg==
+  version "4.8.0"
+  resolved "https://registry.yarnpkg.com/flatgeobuf/-/flatgeobuf-4.8.0.tgz#615bfbe02fc46943cbf13290268a4206d21cd84e"
+  integrity sha512-JvsaOUCwgoVjr0HgBx0gmu9YbBruczQnl7uZHeK/x8SNm6lIK37A16jdDzyEpop5cTeNMrD46xRmag/q6NahpA==
   dependencies:
     "@bokuweb/zstd-wasm" "0.0.27"
     "@repeaterjs/repeater" "3.1.0"
@@ -2467,9 +2467,9 @@ hyparquet@1.25.6:
   integrity sha512-Q9W5IjkVch3ZMnYd4qFv2q8suu5Jc36yt7J+zUNM9grwnP1S189icp0jdEQKM5HJvQkTVy8NMiQ8n/dM5QAt1A==
 
 hyparquet@^1.25.6:
-  version "1.35.1"
-  resolved "https://registry.yarnpkg.com/hyparquet/-/hyparquet-1.35.1.tgz#dcc726d4a8889a1d5b21c72190c5e21bfe70e2d5"
-  integrity sha512-dFXyV240qENWh0KIcfBoZLvVJlV5cHIn7s+YugA4s/qceJdS/MzOQenNrM74gaM+8MCCJZm2ZasbJpHDGT8/0A==
+  version "1.35.2"
+  resolved "https://registry.yarnpkg.com/hyparquet/-/hyparquet-1.35.2.tgz#4ff3c8fcc3f2116fc3653dd219765f444a89e284"
+  integrity sha512-ujMaGyAjBYrwtncVc51/E28vpKoSiAi2Cy6XT6XGb1Ghm2Dn/AIr/za4NOrLz2zMyudS61r9sPHdIbhqzsNr1A==
 
 hysnappy@1.1.1:
   version "1.1.1"
@@ -2705,9 +2705,9 @@ napi-build-utils@^2.0.0:
   integrity sha512-GEbrYkbfF7MoNaoh2iGG84Mnf/WZfB0GdGEsM8wz7Expx/LlWf5U8t9nvJKXSp3qr5IsEbK04cBGhol/KwOsWA==
 
 node-abi@^3.3.0:
-  version "3.104.0"
-  resolved "https://registry.yarnpkg.com/node-abi/-/node-abi-3.104.0.tgz#e90f75184a5cb7ebe2b22759a8686c60494a0885"
-  integrity sha512-J2lVAHTQ8v1J7hl2k1eX70d/Fm+HE1EyUes2dOew59JgBlAW6NB7DABI8kdrgRPehhepJd18p1ivekA8BF7AOg==
+  version "3.106.0"
+  resolved "https://registry.yarnpkg.com/node-abi/-/node-abi-3.106.0.tgz#8fc16b647f2dc1ec058dc6bee6fa149c3cd229fb"
+  integrity sha512-+CZnaXAsONVtIsB75KZUvNNFnhyUsG8lpAO2Xq5zfLWFjEHNWSQNq6N+aBsqTX32gvCNCtCIrSZL9uNiU1rfJQ==
   dependencies:
     semver "^7.3.5"
 
