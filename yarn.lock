@@ -147,6 +147,28 @@
   resolved "https://registry.yarnpkg.com/@inquirer/type/-/type-4.3.2.tgz#48f7fd5590a16871d93c92e120f2cb0f7deccfcd"
   integrity sha512-8qv52TJcz1pUvUcZ4VFJ2xSQQEI3DVbCUJFfVORQ6qAqgb8XaUuNZaZ6ET3D8p9ZBv2dWvNAKPamXNYk+o2vig==
 
+"@mapbox/jsonlint-lines-primitives@^2.0.3":
+  version "2.0.3"
+  resolved "https://registry.yarnpkg.com/@mapbox/jsonlint-lines-primitives/-/jsonlint-lines-primitives-2.0.3.tgz#7d7b0b971fbaf6d60953272db4df03020d3fb004"
+  integrity sha512-0SElaV0uMxEnxzBhhX9WTuPyUeMsAN/SS0i16tjuba4/mio63MG9khjC1a0JAiPGXAwvwm4UfHJURCN7nyudQg==
+
+"@mapbox/unitbezier@^1.0.0":
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/@mapbox/unitbezier/-/unitbezier-1.0.0.tgz#54319aff6c467bb1b909e04895c08cdb966bfbff"
+  integrity sha512-fqd515fjBmANKGGsQ286E2Wvj/XvDFpGzwJxq4CI6jMQue6Oy04uCKp+JWKF00xRTmk6cEu1jPJ9p3xqH8YWqQ==
+
+"@maplibre/maplibre-gl-style-spec@^27.5.0":
+  version "27.6.0"
+  resolved "https://registry.yarnpkg.com/@maplibre/maplibre-gl-style-spec/-/maplibre-gl-style-spec-27.6.0.tgz#b42ce829a3554c800fdb657ffca0705735900876"
+  integrity sha512-7hmM15WNG8Gyz16XGQQ2lGl6TO7RSXcqoy7FhpexzFNGgpa53/N9hgMh21QtPeiJZUd8ZwotHoKPEliD172vKw==
+  dependencies:
+    "@mapbox/jsonlint-lines-primitives" "^2.0.3"
+    "@mapbox/unitbezier" "^1.0.0"
+    json-stringify-pretty-compact "^4.0.0"
+    minimist "^1.2.8"
+    quickselect "^3.0.0"
+    tinyqueue "^3.0.0"
+
 "@msgpackr-extract/msgpackr-extract-darwin-arm64@3.0.7":
   version "3.0.7"
   resolved "https://registry.yarnpkg.com/@msgpackr-extract/msgpackr-extract-darwin-arm64/-/msgpackr-extract-darwin-arm64-3.0.7.tgz#3ce66f828e0b628e7426ccc075935d0b8d4eef6b"
@@ -217,6 +239,11 @@
   version "0.3.9"
   resolved "https://registry.yarnpkg.com/@placemarkio/tokml/-/tokml-0.3.9.tgz#1e561a40b31ec6d85ff50a8586cf19646bc8f2e5"
   integrity sha512-LjD/rzPWF/0gY2tCoS4IPLQZ3/DqxzCmI3/V+dmXdWuZmyi3UIhHgxVfJ//bopxSjWHuGwY/qu4iyuNM+xluug==
+
+"@protomaps/basemaps@^5.7.2":
+  version "5.7.2"
+  resolved "https://registry.yarnpkg.com/@protomaps/basemaps/-/basemaps-5.7.2.tgz#06c0ba62e4317c84d31e54e7e5f4ee20947d22b0"
+  integrity sha512-K1Yk6bWdULulYg+R2QRVXx4NzJZan5YQhpejEG0c1/sXruJrfPIPZuakpf3jwAgVmjIRVQwAv+yRafDeN0aaUQ==
 
 "@repeaterjs/repeater@3.1.0":
   version "3.1.0"
@@ -2561,6 +2588,11 @@ jpeg-js@^0.4.4:
   resolved "https://registry.yarnpkg.com/jpeg-js/-/jpeg-js-0.4.4.tgz#a9f1c6f1f9f0fa80cdb3484ed9635054d28936aa"
   integrity sha512-WZzeDOEtTOBK4Mdsar0IqEU5sMr3vSV2RqkAIzUEV2BHnUfKGyswWFPFwK5EeDo93K3FohSHbLAjj0s1Wzd+dg==
 
+json-stringify-pretty-compact@^4.0.0:
+  version "4.0.0"
+  resolved "https://registry.yarnpkg.com/json-stringify-pretty-compact/-/json-stringify-pretty-compact-4.0.0.tgz#cf4844770bddee3cb89a6170fe4b00eee5dbf1d4"
+  integrity sha512-3CNZ2DnrpByG9Nqj6Xo8vqbjT4F6N+tb4Gb28ESAZjYZ5yqvmc56J+/kuIwkaAMOyblTQhUW7PxMkUb8Q36N3Q==
+
 jsonparse@^1.2.0:
   version "1.3.1"
   resolved "https://registry.yarnpkg.com/jsonparse/-/jsonparse-1.3.1.tgz#3f4dae4a91fac315f71062f8521cc239f1366280"
@@ -2604,13 +2636,15 @@ map-stream@0.0.7:
   integrity sha512-C0X0KQmGm3N2ftbTGBhSyuydQ+vV1LC3f3zPvT3RXHXNZrvfPZcoXp/N5DOa8vedX/rTMm2CjTtivFg2STJMRQ==
 
 mapshaper@^0.8.0:
-  version "0.8.23"
-  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.23.tgz#f0508321dc32b07dc2e86540f1370676364f815e"
-  integrity sha512-xj1BfNwWg+8Zrx51dT+UYJzU6xNFyo3FquZrAn3C4MooXk41tFe7mpjvmRXC7Vw4S9lg+D0O2REaYfWTSbZUKA==
+  version "0.8.24"
+  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.24.tgz#3443e58f9361a4de76c85bbc171d058c75735514"
+  integrity sha512-yfMSBM07uppsxN3RU6QaGzbjwxWSV5iwcTro9jthcy1RXW/U6n9Ckxkn5W4zqTQ3YGOx2CfOdgtUVE5pT3FLOA==
   dependencies:
     "@bokuweb/zstd-wasm" "^0.0.27"
+    "@maplibre/maplibre-gl-style-spec" "^27.5.0"
     "@ngageoint/geopackage" "^4.2.10"
     "@placemarkio/tokml" "^0.3.3"
+    "@protomaps/basemaps" "^5.7.2"
     "@resvg/resvg-wasm" "^2.6.2"
     "@tmcw/togeojson" "^5.6.0"
     "@xmldom/xmldom" "^0.8.15"
@@ -2655,7 +2689,7 @@ mimic-response@^3.1.0:
   resolved "https://registry.yarnpkg.com/mimic-response/-/mimic-response-3.1.0.tgz#2d1d59af9c1b129815accc2c46a022a5ce1fa3c9"
   integrity sha512-z0yWI+4FDrrweS8Zmt4Ej5HdJmky15+L2e6Wgn3+iK5fWzb6T3fhNFq2+MeTRb064c6Wr4N/wv0DzQTjNzHNGQ==
 
-minimist@^1.2.0, minimist@^1.2.3:
+minimist@^1.2.0, minimist@^1.2.3, minimist@^1.2.8:
   version "1.2.8"
   resolved "https://registry.yarnpkg.com/minimist/-/minimist-1.2.8.tgz#c1a464e7693302e082a075cee0c057741ac4772c"
   integrity sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==
@@ -3121,6 +3155,11 @@ tinyqueue@^2.0.3:
   version "2.0.3"
   resolved "https://registry.yarnpkg.com/tinyqueue/-/tinyqueue-2.0.3.tgz#64d8492ebf39e7801d7bd34062e29b45b2035f08"
   integrity sha512-ppJZNDuKGgxzkHihX8v9v9G5f+18gzaTfrukGrq6ueg0lmH4nqVnA2IPG0AEH3jKEk2GRJCUhDoqpoiw3PHLBA==
+
+tinyqueue@^3.0.0:
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/tinyqueue/-/tinyqueue-3.0.0.tgz#101ea761ccc81f979e29200929e78f1556e3661e"
+  integrity sha512-gRa9gwYU3ECmQYv3lslts5hxuIa90veaEcxDYuu3QGOIAEM2mOZkVHp48ANJuu1CURtRdHKUBY5Lm1tHV+sD4g==
 
 topojson-client@3.x:
   version "3.1.0"
