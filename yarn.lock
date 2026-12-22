@@ -2091,9 +2091,9 @@ chalk@4.1.1:
     supports-color "^7.1.0"
 
 chardet@^2.1.1:
-  version "2.2.0"
-  resolved "https://registry.yarnpkg.com/chardet/-/chardet-2.2.0.tgz#005d664f2cbd4961888d2e2c32c5a69e59d8eec4"
-  integrity sha512-rddelWYNPRrXq6PtNEN2S3f6t9ILzvqaN5pVgi4kqt9jHQaXIial9PznB5iSPVlQSLNaaH22ItWz3EJtQ10+OA==
+  version "2.2.1"
+  resolved "https://registry.yarnpkg.com/chardet/-/chardet-2.2.1.tgz#1d8f8a858ad124a0d42828002903993898c19201"
+  integrity sha512-ItKNBi/dUYcWB6Ys3btYdzcHppP95pi73S10dz3IZeDiGb4Y/Lld1ZcUX0zDCRuSSvbCKc93hnll0KVv331zGA==
 
 chownr@^1.1.1:
   version "1.1.4"
@@ -2494,9 +2494,9 @@ hyparquet@1.25.6:
   integrity sha512-Q9W5IjkVch3ZMnYd4qFv2q8suu5Jc36yt7J+zUNM9grwnP1S189icp0jdEQKM5HJvQkTVy8NMiQ8n/dM5QAt1A==
 
 hyparquet@^1.25.6:
-  version "1.35.2"
-  resolved "https://registry.yarnpkg.com/hyparquet/-/hyparquet-1.35.2.tgz#4ff3c8fcc3f2116fc3653dd219765f444a89e284"
-  integrity sha512-ujMaGyAjBYrwtncVc51/E28vpKoSiAi2Cy6XT6XGb1Ghm2Dn/AIr/za4NOrLz2zMyudS61r9sPHdIbhqzsNr1A==
+  version "1.35.3"
+  resolved "https://registry.yarnpkg.com/hyparquet/-/hyparquet-1.35.3.tgz#6bed0dc85c703de7051a762a01afc21f707cdda7"
+  integrity sha512-iBBq9l7g5oVRDO7y9x0/Sst8/hcH3NSNuJ2lsIiDDasi3eRFsKK89pjv6gDjZSShWsHjdH7MW0HjtqvXZyRWRQ==
 
 hysnappy@1.1.1:
   version "1.1.1"
@@ -2636,9 +2636,9 @@ map-stream@0.0.7:
   integrity sha512-C0X0KQmGm3N2ftbTGBhSyuydQ+vV1LC3f3zPvT3RXHXNZrvfPZcoXp/N5DOa8vedX/rTMm2CjTtivFg2STJMRQ==
 
 mapshaper@^0.8.0:
-  version "0.8.24"
-  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.24.tgz#3443e58f9361a4de76c85bbc171d058c75735514"
-  integrity sha512-yfMSBM07uppsxN3RU6QaGzbjwxWSV5iwcTro9jthcy1RXW/U6n9Ckxkn5W4zqTQ3YGOx2CfOdgtUVE5pT3FLOA==
+  version "0.8.25"
+  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.25.tgz#9119f49fef8022f1486b356060a5c3070382d271"
+  integrity sha512-zvAFJ+xlFWxXPKMINxhfYveXcoR3ffJXCwMFiVe2C/DtNtguBkYFn+zaK7jgXSUA7UYYfQbOkVIZ88s5D12qaQ==
   dependencies:
     "@bokuweb/zstd-wasm" "^0.0.27"
     "@maplibre/maplibre-gl-style-spec" "^27.5.0"
@@ -2739,9 +2739,9 @@ napi-build-utils@^2.0.0:
   integrity sha512-GEbrYkbfF7MoNaoh2iGG84Mnf/WZfB0GdGEsM8wz7Expx/LlWf5U8t9nvJKXSp3qr5IsEbK04cBGhol/KwOsWA==
 
 node-abi@^3.3.0:
-  version "3.106.0"
-  resolved "https://registry.yarnpkg.com/node-abi/-/node-abi-3.106.0.tgz#8fc16b647f2dc1ec058dc6bee6fa149c3cd229fb"
-  integrity sha512-+CZnaXAsONVtIsB75KZUvNNFnhyUsG8lpAO2Xq5zfLWFjEHNWSQNq6N+aBsqTX32gvCNCtCIrSZL9uNiU1rfJQ==
+  version "3.107.0"
+  resolved "https://registry.yarnpkg.com/node-abi/-/node-abi-3.107.0.tgz#12bc66ebd2dfd73f056a06b69e1e3ae5eff7b8ce"
+  integrity sha512-9rVZaxaRpY989jQiFYX0MApfv+WClSEQRf3iVk0fDCRmXLvhDhs8JxY0pW7YZZTkuTFeTpteCUAYWnx23w4IBA==
   dependencies:
     semver "^7.3.5"
 
