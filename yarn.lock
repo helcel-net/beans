@@ -158,9 +158,9 @@
   integrity sha512-fqd515fjBmANKGGsQ286E2Wvj/XvDFpGzwJxq4CI6jMQue6Oy04uCKp+JWKF00xRTmk6cEu1jPJ9p3xqH8YWqQ==
 
 "@maplibre/maplibre-gl-style-spec@^27.5.0":
-  version "27.6.0"
-  resolved "https://registry.yarnpkg.com/@maplibre/maplibre-gl-style-spec/-/maplibre-gl-style-spec-27.6.0.tgz#b42ce829a3554c800fdb657ffca0705735900876"
-  integrity sha512-7hmM15WNG8Gyz16XGQQ2lGl6TO7RSXcqoy7FhpexzFNGgpa53/N9hgMh21QtPeiJZUd8ZwotHoKPEliD172vKw==
+  version "27.7.0"
+  resolved "https://registry.yarnpkg.com/@maplibre/maplibre-gl-style-spec/-/maplibre-gl-style-spec-27.7.0.tgz#96fa97b069d152de54bc37855b86b77c654ccbb2"
+  integrity sha512-RzPpbOPGxU1pycKYMDxnw+zY1SwqMi7Se2eJ07zxjE/xBg4xPktxdva3NdFBBqQVWE/RiMq2e2R/Avi8MbpDWg==
   dependencies:
     "@mapbox/jsonlint-lines-primitives" "^2.0.3"
     "@mapbox/unitbezier" "^1.0.0"
@@ -2267,9 +2267,9 @@ earcut@^2.2.4:
   integrity sha512-/pjZsA1b4RPHbeWZQn66SWS8nZZWLQQ23oE3Eam7aroEFGEvwKAsJfZ9ytiEMycfzXWpca4FA9QIOehf7PocBQ==
 
 earcut@^3.0.0:
-  version "3.2.5"
-  resolved "https://registry.yarnpkg.com/earcut/-/earcut-3.2.5.tgz#2cdf3fbfe5ee75901eb8c55035ad613638312068"
-  integrity sha512-JCdBMrEv2uwB6KF3cX8SHsJNuMEY5KGrDxwYhTnLijK0TFLg6MfigJQSHAyrOMYaQk+T7FTSvlqWvW3OQZXCcA==
+  version "3.3.0"
+  resolved "https://registry.yarnpkg.com/earcut/-/earcut-3.3.0.tgz#d9d41a1b06964d05a96d39abf56970c9f67a8c18"
+  integrity sha512-hgZvDTH+v/vKMPC83r0x7UiIl/FJeX0+OG16INfInE9Ch7oytO5wrYq3oVwPLZ2+4Cwnjo3DbAdFVYWW3VKBaQ==
 
 end-of-stream@^1.1.0, end-of-stream@^1.4.1:
   version "1.4.5"
@@ -2636,9 +2636,9 @@ map-stream@0.0.7:
   integrity sha512-C0X0KQmGm3N2ftbTGBhSyuydQ+vV1LC3f3zPvT3RXHXNZrvfPZcoXp/N5DOa8vedX/rTMm2CjTtivFg2STJMRQ==
 
 mapshaper@^0.8.0:
-  version "0.8.25"
-  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.25.tgz#9119f49fef8022f1486b356060a5c3070382d271"
-  integrity sha512-zvAFJ+xlFWxXPKMINxhfYveXcoR3ffJXCwMFiVe2C/DtNtguBkYFn+zaK7jgXSUA7UYYfQbOkVIZ88s5D12qaQ==
+  version "0.8.26"
+  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.26.tgz#4cb92a846295073f8ac5c433eccd06e6a1a695b4"
+  integrity sha512-DFEHcr+l9NSh/yDqvc8SpuEHGlvQdZbMjrITQsGuHDIHrDqjNDA6IAZR4KCLcjfpUmPsPrlgJqlAALmHYmAriA==
   dependencies:
     "@bokuweb/zstd-wasm" "^0.0.27"
     "@maplibre/maplibre-gl-style-spec" "^27.5.0"
