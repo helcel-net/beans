@@ -2636,9 +2636,9 @@ map-stream@0.0.7:
   integrity sha512-C0X0KQmGm3N2ftbTGBhSyuydQ+vV1LC3f3zPvT3RXHXNZrvfPZcoXp/N5DOa8vedX/rTMm2CjTtivFg2STJMRQ==
 
 mapshaper@^0.8.0:
-  version "0.8.26"
-  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.26.tgz#4cb92a846295073f8ac5c433eccd06e6a1a695b4"
-  integrity sha512-DFEHcr+l9NSh/yDqvc8SpuEHGlvQdZbMjrITQsGuHDIHrDqjNDA6IAZR4KCLcjfpUmPsPrlgJqlAALmHYmAriA==
+  version "0.8.27"
+  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.27.tgz#dd8482b186db4be6593e6962e5f5c51d9c0c7391"
+  integrity sha512-6JJ0TPW0Rb4BapSVR5A2wIS7Qi/iiFVRmTZFjKAmoEa9/nU2NBkQm12IZYpbCWpDXCLk5iC8ZJW0TrnaGEdZMA==
   dependencies:
     "@bokuweb/zstd-wasm" "^0.0.27"
     "@maplibre/maplibre-gl-style-spec" "^27.5.0"
