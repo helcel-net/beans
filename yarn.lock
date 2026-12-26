@@ -2091,9 +2091,9 @@ chalk@4.1.1:
     supports-color "^7.1.0"
 
 chardet@^2.1.1:
-  version "2.2.1"
-  resolved "https://registry.yarnpkg.com/chardet/-/chardet-2.2.1.tgz#1d8f8a858ad124a0d42828002903993898c19201"
-  integrity sha512-ItKNBi/dUYcWB6Ys3btYdzcHppP95pi73S10dz3IZeDiGb4Y/Lld1ZcUX0zDCRuSSvbCKc93hnll0KVv331zGA==
+  version "2.2.2"
+  resolved "https://registry.yarnpkg.com/chardet/-/chardet-2.2.2.tgz#0cc04e801a1d0bfc44b6546a32e8542b3d1b4eef"
+  integrity sha512-ILYW2ZVr90VO4vzm8H1/0lz3fR/gx3qzqa2lWLox/cCjbEppuNlhxay1E28O/QgB+yRmk+0UbagDRj8s3AkDLQ==
 
 chownr@^1.1.1:
   version "1.1.4"
@@ -2636,9 +2636,9 @@ map-stream@0.0.7:
   integrity sha512-C0X0KQmGm3N2ftbTGBhSyuydQ+vV1LC3f3zPvT3RXHXNZrvfPZcoXp/N5DOa8vedX/rTMm2CjTtivFg2STJMRQ==
 
 mapshaper@^0.8.0:
-  version "0.8.27"
-  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.27.tgz#dd8482b186db4be6593e6962e5f5c51d9c0c7391"
-  integrity sha512-6JJ0TPW0Rb4BapSVR5A2wIS7Qi/iiFVRmTZFjKAmoEa9/nU2NBkQm12IZYpbCWpDXCLk5iC8ZJW0TrnaGEdZMA==
+  version "0.8.31"
+  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.31.tgz#dde5afe4bc9b8630545c6c856f2d34114e3fbf34"
+  integrity sha512-9IEKthof7OAdm6YXJPb5BOZB2RwYG+ONk1e3FY0Uirhsh2d6xrB7NTkA4QnSykOnK73q4F4VoUqlpWDUv5L4iA==
   dependencies:
     "@bokuweb/zstd-wasm" "^0.0.27"
     "@maplibre/maplibre-gl-style-spec" "^27.5.0"
