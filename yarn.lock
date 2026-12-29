@@ -1998,9 +1998,9 @@ JSONStream@^1.0.0:
     through ">=2.2.7 <3"
 
 adm-zip@^0.6.1:
-  version "0.6.1"
-  resolved "https://registry.yarnpkg.com/adm-zip/-/adm-zip-0.6.1.tgz#5b95da4a6e7af0663b71457c06e1517fa6ac8d5f"
-  integrity sha512-Xwrja8nx9e5o2N1my4DsKCeKpdrnACyr1wtbPxBDgGzKzKyE9kRtBFA8mWldI+RVlD7CBZNWY/wQ2+ydwOR6kQ==
+  version "0.6.3"
+  resolved "https://registry.yarnpkg.com/adm-zip/-/adm-zip-0.6.3.tgz#e17eeba8b19243c6523924b42dea80e26bb1c8b6"
+  integrity sha512-f3vcU7RXMwe4j+wyQuFDukdS7intYeaFXfvMf5SfnxjwCmCt3QafEGvrsQvOcyK9SWPyJGXlib4NzxMPKNa1Bg==
 
 ansi-styles@^4.1.0:
   version "4.3.0"
@@ -2511,9 +2511,9 @@ iconv-lite@^0.6.3:
     safer-buffer ">= 2.1.2 < 3.0.0"
 
 iconv-lite@^0.7.2:
-  version "0.7.3"
-  resolved "https://registry.yarnpkg.com/iconv-lite/-/iconv-lite-0.7.3.tgz#84ee12f963e7de50bc01a13e160a078b3b0f415f"
-  integrity sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ==
+  version "0.7.4"
+  resolved "https://registry.yarnpkg.com/iconv-lite/-/iconv-lite-0.7.4.tgz#d158bdba5360b9aabfb4c56049d33c23686b539b"
+  integrity sha512-JIWRI772uq3lLY2dGXobofJrNapseScFiTWtnDpC4PP+QnoFjP6AFx0xgTofV5NWnK8U3ZxapTj7HV6jOumurA==
   dependencies:
     safer-buffer ">= 2.1.2 < 3.0.0"
 
@@ -2636,9 +2636,9 @@ map-stream@0.0.7:
   integrity sha512-C0X0KQmGm3N2ftbTGBhSyuydQ+vV1LC3f3zPvT3RXHXNZrvfPZcoXp/N5DOa8vedX/rTMm2CjTtivFg2STJMRQ==
 
 mapshaper@^0.8.0:
-  version "0.8.36"
-  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.36.tgz#23aac5d5d56fc6a3791096ce643e6c4885645822"
-  integrity sha512-LX+S8q5CcZm84ivS5wIBcmLbn5RxglDiYw7wLpbKeaK9Eqyqk4LCdsU5Zvka7esYr7SNkcZ7c9HN4U6F4vhO4w==
+  version "0.8.37"
+  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.37.tgz#f06bac51cc3b7a99d112ed461cf4b5f3ac512082"
+  integrity sha512-VFRpH47Zu1lZUNA1WxGeDvXWqVSjWLHh5zKWivajmP4DpVO0ahUx/Mog8iZ0OnXb011OIGZGTFpMnhGOvsqvJA==
   dependencies:
     "@bokuweb/zstd-wasm" "^0.0.27"
     "@maplibre/maplibre-gl-style-spec" "^27.5.0"
@@ -3269,9 +3269,9 @@ xml-utils@^1.10.2:
   integrity sha512-RqM+2o1RYs6T8+3DzDSoTRAUfrvaejbVHcp3+thnAtDKo8LskR+HomLajEy5UjTz24rpka7AxVBRR3g2wTUkJA==
 
 zarrita@^0.7.1:
-  version "0.7.7"
-  resolved "https://registry.yarnpkg.com/zarrita/-/zarrita-0.7.7.tgz#02f889eec442eaf303b0a13fdd5959eb4157fdbd"
-  integrity sha512-OxqPFBEHbqtupl3Y9ZX37nXrAbk0UljXdr6ykHiFaz/1vXnb9/EYHXCWjPQ3syc4Ssdu//s8INVgeJHThMF8dA==
+  version "0.7.8"
+  resolved "https://registry.yarnpkg.com/zarrita/-/zarrita-0.7.8.tgz#107e48eff6f4251998e168b637a3ae3960f28e55"
+  integrity sha512-R1ggwMGT8oMkoem8QoKaMgdf96tCnR/dP78GBX2wD0jBlX/f7bpHVxeYJ5sspp4bFsfXqW8Poe9XRzI79Fdu8A==
   dependencies:
     "@zarrita/storage" "^0.2.1"
     numcodecs "^0.3.2"
