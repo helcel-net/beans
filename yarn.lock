@@ -2474,12 +2474,12 @@ has-flag@^4.0.0:
   integrity sha512-EykJT/Q1KjTWctppgIAgfSO0tKVuZUjhgMr17kqTumMl6Afv3EISleU7qZUzoXDFTAHTDC4NOoG/ZxU3EvlMPQ==
 
 hyparquet-compressors@^1.1.1:
-  version "1.1.5"
-  resolved "https://registry.yarnpkg.com/hyparquet-compressors/-/hyparquet-compressors-1.1.5.tgz#54ec2cd4463e7a9984c9f5e8fd967e47c76f46f2"
-  integrity sha512-l34Dsd9rRxt99WBhZxPagGi54TQgURA2VrMqqOmEByPAlEE1PciAUUZ1QiaSAS/PNDBJ50rcOfrHXGrTaq7MKw==
+  version "1.1.6"
+  resolved "https://registry.yarnpkg.com/hyparquet-compressors/-/hyparquet-compressors-1.1.6.tgz#2e336b9b3f72d2d3c866607ab1b604180795c462"
+  integrity sha512-gaqXrnv/8D2G+uq1RGFZnHZLZUiZEh9RwYMbcQUwJdvkY/e2xRojyABGR+In++MP5TQTze+TTinGqyDGIHIg/g==
   dependencies:
     fzstd "0.1.1"
-    hysnappy "1.1.1"
+    hysnappy "1.1.2"
 
 hyparquet-writer@^0.14.0:
   version "0.14.0"
@@ -2494,14 +2494,14 @@ hyparquet@1.25.6:
   integrity sha512-Q9W5IjkVch3ZMnYd4qFv2q8suu5Jc36yt7J+zUNM9grwnP1S189icp0jdEQKM5HJvQkTVy8NMiQ8n/dM5QAt1A==
 
 hyparquet@^1.25.6:
-  version "1.35.3"
-  resolved "https://registry.yarnpkg.com/hyparquet/-/hyparquet-1.35.3.tgz#6bed0dc85c703de7051a762a01afc21f707cdda7"
-  integrity sha512-iBBq9l7g5oVRDO7y9x0/Sst8/hcH3NSNuJ2lsIiDDasi3eRFsKK89pjv6gDjZSShWsHjdH7MW0HjtqvXZyRWRQ==
+  version "1.35.4"
+  resolved "https://registry.yarnpkg.com/hyparquet/-/hyparquet-1.35.4.tgz#e8fd816a8c6aa1397f019496d7616aa387e91fe8"
+  integrity sha512-Nz0S5m7oNLEczDMt53JHbKbyCNdwqo5szGbHgRSvTfN1XSlyDQyFxTbxxuxx1iyrJTqJqP6dfuhmKxUQdWiAdg==
 
-hysnappy@1.1.1:
-  version "1.1.1"
-  resolved "https://registry.yarnpkg.com/hysnappy/-/hysnappy-1.1.1.tgz#30b688c94f6537e418f8b502a7e65cdc0b942341"
-  integrity sha512-/V9XcN2NtRyWjR4LYMfvnvasVVF8jbT/ej0eofBQjZel91E3D813FQ3mQC6gDSMMTCq/FJh28XHeyqr3I/oBRw==
+hysnappy@1.1.2:
+  version "1.1.2"
+  resolved "https://registry.yarnpkg.com/hysnappy/-/hysnappy-1.1.2.tgz#dfd24563021bce27a0fdfa124166ffa4dc8a7e6b"
+  integrity sha512-BmOXvB/T+bCUaiMYdr5/hbOuqoNbbtOsTbWO+YduMqgo51RJ7RtacqNnsMnhpo7JMsOr3rQNAbAfe5a8bWY7qQ==
 
 iconv-lite@^0.6.3:
   version "0.6.3"
@@ -2636,9 +2636,9 @@ map-stream@0.0.7:
   integrity sha512-C0X0KQmGm3N2ftbTGBhSyuydQ+vV1LC3f3zPvT3RXHXNZrvfPZcoXp/N5DOa8vedX/rTMm2CjTtivFg2STJMRQ==
 
 mapshaper@^0.8.0:
-  version "0.8.39"
-  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.39.tgz#f2f08d0a7d6a9bc81d99aaa8fdcf82a3d5d13913"
-  integrity sha512-GYOWFRgpaVzxtCGhlfNVHnDvk+Ni3TUdZyU85EwIkvKTi5wqFeWEyuDeRmhtXkaenHL5hXUzH+d8bHD8T14T/w==
+  version "0.8.40"
+  resolved "https://registry.yarnpkg.com/mapshaper/-/mapshaper-0.8.40.tgz#0949429473d3877b120fd81e3708c04270ac34d9"
+  integrity sha512-qTxyNnEVVeDxGtQc+6TorZPxFRhLB/4RwWlDU8TvoqReqLLpuFO6q9NeyxbrrankYczof91RPfn9Y2a8sExdqA==
   dependencies:
     "@bokuweb/zstd-wasm" "^0.0.27"
     "@maplibre/maplibre-gl-style-spec" "^27.5.0"
